@@ -214,5 +214,23 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "imran",
+    "platform": "web",
+    "profile": "Owns a 7-car prestige hire firm in east London, 38, takes every booking in Instagram DMs and WhatsApp, has had a deposit dispute and a car come back damaged with no proof. Busy, sceptical of software.",
+    "goal": "Work out what KeyProof would change about how he takes a booking today, what it costs, and how to ask for access; report anything that confuses him or reads as not meant for a small firm.",
+    "locale": "en-GB",
+    "geo": [51.5386, 0.0335],
+    "device": {"name": "iPhone 13, Safari (WebKit)", "emulate": "iPhone 13", "theme": "dark"}
+  },
+  {
+    "id": "donna",
+    "platform": "web",
+    "profile": "Runs bookings for a 20-vehicle car and van hire firm in Birmingham, 55, long-sighted, careful, wants to see exactly what the customer receives before trusting it.",
+    "goal": "Find what the hirer sees when they get the link, how the deposit and photos work, and whether the firm or KeyProof decides about damage; open /demo and follow it to the end.",
+    "locale": "en-GB",
+    "geo": [52.4862, -1.8904],
+    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "light", "increase_contrast": true}
   }
 ]
